@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRO NOOB | IT Solutions & Training</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <div class="logo-icon">PN</div>
+                    <div class="logo-text">PRO <span>NOOB</span></div>
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#popular-courses">Popular Courses</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#mentors">Mentors</a></li>
+                    <li><a href="#blogs">Blogs</a></li>
+                </ul>
+                
+                <div class="search-portal">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search courses...">
+                    </div>
+                    <button class="btn" id="studentPortalBtn">Student Portal</button>
+                </div>
+                
+                <div class="mobile-toggle" id="mobileToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Transform Your <span>IT Career</span> With PRO NOOB</h1>
+                    <p>We provide cutting-edge IT training, mentorship, and solutions to help you succeed in the digital world. From beginner to expert, we've got you covered with our comprehensive programs.</p>
+                    <a href="#popular-courses" class="btn">Explore Popular Courses</a>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-visual">
+                        <div class="hero-visual-content">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="hero-tagline">Code • Learn • Grow</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Courses Section -->
+    <section class="popular-courses" id="popular-courses">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Courses</h2>
+                <p>Our most sought-after IT courses taught by industry experts</p>
+            </div>
+            
+            <div class="courses-container">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fab fa-java"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Java Programming</h3>
+                        <p>Master Java from basics to advanced concepts including OOP, Collections, Multithreading, and Spring Framework.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-enrollment">2,450+ students</div>
+                        </div>
+                        <div class="course-price">$199</div>
+                    </div>
+                </div>
+                
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Advanced Excel</h3>
+                        <p>Learn advanced Excel functions, data analysis, pivot tables, macros, and automation for business intelligence.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-enrollment">3,120+ students</div>
+                        </div>
+                        <div class="course-price">$149</div>
+                    </div>
+                </div>
+                
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>SQL & Database Design</h3>
+                        <p>Comprehensive SQL training covering queries, joins, subqueries, indexing, and database design principles.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-enrollment">2,890+ students</div>
+                        </div>
+                        <div class="course-price">$179</div>
+                    </div>
+                </div>
+                
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>React Development</h3>
+                        <p>Build modern web applications with React, Redux, React Router, Hooks, and integrate with REST APIs.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-enrollment">3,450+ students</div>
+                        </div>
+                        <div class="course-price">$229</div>
+                    </div>
+                </div>
+                
+                <!-- Course 5 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Python for Data Science</h3>
+                        <p>Python programming focused on data analysis, visualization, machine learning, and scientific computing.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                            <div class="course-enrollment">4,210+ students</div>
+                        </div>
+                        <div class="course-price">$249</div>
+                    </div>
+                </div>
+                
+                <!-- Course 6 -->
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Cybersecurity Fundamentals</h3>
+                        <p>Learn essential cybersecurity concepts, threat detection, network security, and ethical hacking basics.</p>
+                        <div class="course-meta">
+                            <div class="course-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                            <div class="course-enrollment">1,980+ students</div>
+                        </div>
+                        <div class="course-price">$199</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-action">
+                <button class="btn btn-view-more" id="viewMoreCourses">View More Courses</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story Section -->
+    <section class="our-story" id="our-story">
+        <div class="container">
+            <div class="section-title">
+                <h2>Photographs of Our Story</h2>
+                <p>Glimpse into the PRO NOOB learning experience and community</p>
+            </div>
+            
+            <div class="story-container">
+                <div class="story-card">
+                    <div class="story-image" style="background-image: url('img/cl1.PNG');"></div>
+                    <div class="story-caption">
+                        <h4>Collaborative Learning</h4>
+                        <p>Students working together in teams to solve coding challenges and projects.</p>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-image" style="background-image: url('img/cl2.PNG');"></div>
+                    <div class="story-caption">
+                        <h4>Expert Mentorship</h4>
+                        <p>One-on-one guidance from industry professionals during lab sessions.</p>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-image" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80');"></div>
+                    <div class="story-caption">
+                        <h4>Hands-on Workshops</h4>
+                        <p>Practical workshops where students apply concepts to real-world scenarios.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-action">
+                <button class="btn btn-view-more" id="viewMoreStories">View More Stories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by" id="trusted-by">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted by Industry Leaders</h2>
+                <p>We're proud to be recognized and trusted by top companies worldwide</p>
+            </div>
+            
+            <div class="companies-container">
+                <div class="company-logo">Google</div>
+                <div class="company-logo">Microsoft</div>
+                <div class="company-logo">Amazon</div>
+                <div class="company-logo">IBM</div>
+                <div class="company-logo">Intel</div>
+                <div class="company-logo">Cisco</div>
+                <div class="company-logo">Accenture</div>
+                <div class="company-logo">Infosys</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Reviews Section -->
+    <section class="google-reviews" id="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <h2>Google Reviews</h2>
+                <div class="rating-overview">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="rating-text">4.9/5 <span>• 15+ Google Reviews</span></div>
+                </div>
+                <p>See what our students say about their learning experience with PRO NOOB</p>
+            </div>
+            
+            <div class="reviews-container">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">MJ</div>
+                        <div class="reviewer-details">
+                            <h4>Michael Johnson</h4>
+                            <div class="review-date">2 weeks ago</div>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="review-text">
+                        "The Java course exceeded my expectations. The instructor explained complex concepts in a simple way. I landed a Java developer job just 2 months after completing the course!"
+                    </div>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">SR</div>
+                        <div class="reviewer-details">
+                            <h4>Sarah Rodriguez</h4>
+                            <div class="review-date">1 month ago</div>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="review-text">
+                        "PRO NOOB's React course is fantastic! The projects were realistic and helped me build a strong portfolio. I received three job offers within a month of completing the course."
+                    </div>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">DK</div>
+                        <div class="reviewer-details">
+                            <h4>David Kim</h4>
+                            <div class="review-date">3 weeks ago</div>
+                        </div>
+                    </div>
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="review-text">
+                        "The cybersecurity program is top-notch. The hands-on labs simulated real-world scenarios. I passed my Security+ certification on the first attempt thanks to this course."
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-actions">
+                <button class="btn btn-view-more" id="viewMoreReviews">View More Reviews</button>
+                <button class="btn btn-love" id="showLoveBtn">
+                    <i class="fas fa-heart"></i> Show Your Love
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers Section -->
+    <section class="special-offers" id="offers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Special Offers</h2>
+                <p>Limited-time offers on our most popular IT courses and certification programs</p>
+            </div>
+            
+            <div class="offers-container">
+                <div class="offer-card">
+                    <div class="offer-badge">50% OFF</div>
+                    <div class="offer-content">
+                        <h3>Full Stack Web Development</h3>
+                        <p>Master front-end and back-end technologies to become a complete web developer. Build real-world projects.</p>
+                        <div class="offer-price">
+                            <div class="current-price">$299</div>
+                            <div class="original-price">$598</div>
+                        </div>
+                        <a href="#" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-badge">40% OFF</div>
+                    <div class="offer-content">
+                        <h3>Data Science & AI</h3>
+                        <p>Learn Python, Machine Learning, and Data Analysis from industry experts. Get certified and job-ready.</p>
+                        <div class="offer-price">
+                            <div class="current-price">$399</div>
+                            <div class="original-price">$665</div>
+                        </div>
+                        <a href="#" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-badge">30% OFF</div>
+                    <div class="offer-content">
+                        <h3>Cybersecurity Certification</h3>
+                        <p>Become a cybersecurity expert with hands-on training in ethical hacking, network security, and more.</p>
+                        <div class="offer-price">
+                            <div class="current-price">$349</div>
+                            <div class="original-price">$499</div>
+                        </div>
+                        <a href="#" class="btn">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-action">
+                <button class="btn btn-view-more" id="viewMoreOffers">View More Offers</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Student Testimonials</h2>
+                <p>See what our students say about their learning experience with PRO NOOB</p>
+            </div>
+            
+            <div class="testimonial-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The Full Stack Web Development course changed my career completely. I landed a job as a developer just 3 months after completing the program. The mentors were incredibly supportive!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SR</div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Web Developer at TechCorp</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "As a complete beginner in programming, I was nervous about starting the Data Science course. But the structured curriculum and amazing mentors made the learning journey smooth and enjoyable."
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Michael Kim</h4>
+                            <p>Data Analyst at DataInsights</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "The cybersecurity program exceeded my expectations. The hands-on labs and real-world scenarios prepared me for my current role as a security analyst. Highly recommend PRO NOOB!"
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <h4>Alex Rodriguez</h4>
+                            <p>Security Analyst at SecureNet</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-action">
+                <button class="btn btn-view-more" id="viewMoreTestimonials">View More Testimonials</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section class="mentors" id="mentors">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Expert Mentors</h2>
+                <p>Learn from industry professionals with years of experience in their respective fields</p>
+            </div>
+            
+            <div class="mentors-container">
+                <div class="mentor-card">
+                    <div class="mentor-image">
+                        <img src="img/img1.JPG">
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Rez The Coder</h3>
+                        <p>Full Stack Developer</p>
+                        <p>25+ years of experience. Former lead developer at Google.</p>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">ML</span>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-image">
+                        <img src="img/img2.JPG" alt="">
+                    </div>
+                    <div class="mentor-info">
+                        <h3>D&G Coder</h3>
+                        <p>Data Scientist</p>
+                        <p>8+ years in ML and AI. PhD in Computer Science from Stanford.</p>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">ML</span>
+                            <span class="skill-tag">Network Security</span>
+                            <span class="skill-tag">JavaScript</span>
+
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mentor-card">
+                    <div class="mentor-image">
+                        <img src="img/img3.JPG" alt="">
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Sanu Coder</h3>
+                        <p>Cybersecurity Expert</p>
+                        <p>10+ years in security. Certified Ethical Hacker and Penetration Tester.</p>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">Ethical Hacking</span>
+                            <span class="skill-tag">Network Security</span>
+                            <span class="skill-tag">Cryptography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-image">
+                        <img src="img/img4.JPG" alt="">
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Aman Chaudhary Coder</h3>
+                        <p>Cybersecurity Expert</p>
+                        <p>11+ years in security. Certified Ethical Hacker and Penetration Tester.</p>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">SQL</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Cryptography</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-image">
+                        <img src="img/img5.JPG" alt="">
+                    </div>
+                    <div class="mentor-info">
+                        <h3>Niranjan Coder</h3>
+                        <p>Full Stack Developer</p>
+                        <p>10+ years in security. Certified Ethical Hacker and Penetration Tester.</p>
+                        <div class="mentor-skills">
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Network Security</span>
+                            <span class="skill-tag">Cryptography</span>
+                            <span class="skill-tag">Cyber Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section-action">
+                <button class="btn btn-view-more" id="viewMoreMentors">View More Mentors</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blogs Section -->
+    <section class="blogs" id="blogs">
+        <div class="container">
+            <div class="section-title">
+                <h2>Latest Blogs</h2>
+                <p>Stay updated with the latest trends, tips, and insights in the IT industry</p>
+            </div>
+            
+            <div class="blogs-container">
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> May 15, 2023</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>Top 5 Programming Languages to Learn in 2023</h3>
+                        <p>Discover which programming languages are in highest demand and why they're essential for your career growth.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 2, 2023</span>
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <h3>How AI is Transforming Software Development</h3>
+                        <p>Explore the impact of artificial intelligence on coding, debugging, and the future of software engineering.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="blog-card">
+                    <div class="blog-image">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 20, 2023</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3>Essential Cybersecurity Practices for Remote Workers</h3>
+                        <p>Learn how to protect your data and maintain security while working from home or in a hybrid environment.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="login-modal" id="loginModal">
+        <div class="login-content">
+            <div class="close-modal" id="closeLoginModal">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="login-header">
+                <h2>Student Portal Login</h2>
+                <p>Access your courses, assignments, and progress</p>
+            </div>
+            <div class="login-form">
+                <div class="login-method-tabs">
+                    <div class="login-tab active" data-tab="email">
+                        <i class="fas fa-envelope"></i> Email
+                    </div>
+                    <div class="login-tab" data-tab="phone">
+                        <i class="fas fa-phone"></i> Phone
+                    </div>
+                </div>
+                
+                <form id="loginForm">
+                    <!-- Email Login Tab -->
+                    <div class="login-tab-content active" id="email-tab">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Phone Login Tab -->
+                    <div class="login-tab-content" id="phone-tab">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                        </div>
+                    </div>
+                    
+                    <!-- Common Password Field -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                    
+                    <div class="login-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a class="forgot-password" id="openForgotModal">Forgot Password?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;">Login to Portal</button>
+                    
+                    <div style="text-align: center; margin-top: 20px; color: var(--gray);">
+                        New student? <a href="#" style="color: var(--primary); font-weight: 600;">Create an account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div class="forgot-modal" id="forgotModal">
+        <div class="forgot-content">
+            <div class="close-modal" id="closeForgotModal">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="forgot-header">
+                <h2>Forgot Password</h2>
+                <p>Enter your email to reset your password</p>
+            </div>
+            <div class="forgot-form">
+                <div class="success-message" id="forgotSuccessMessage">
+                    <p><i class="fas fa-check-circle"></i> OTP has been sent to your email. Please check your inbox.</p>
+                </div>
+                
+                <form id="forgotForm">
+                    <div class="form-group">
+                        <label for="forgotEmail">Email Address</label>
+                        <input type="email" id="forgotEmail" placeholder="Enter your registered email" required>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;" id="sendOtpBtn">Send OTP</button>
+                    
+                    <div style="text-align: center; margin-top: 20px;">
+                        <a class="back-to-login" id="backToLogin">Back to Login</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- OTP Verification Modal -->
+    <div class="otp-modal" id="otpModal">
+        <div class="otp-content">
+            <div class="close-modal" id="closeOtpModal">
+                <i class="fas fa-times"></i>
+            </div>
+            <div class="otp-header">
+                <h2>Verify OTP</h2>
+                <p>Enter the 6-digit OTP sent to your email</p>
+            </div>
+            <div class="otp-form">
+                <div class="success-message" id="otpSuccessMessage">
+                    <p><i class="fas fa-check-circle"></i> Password reset successful! You can now login with your new password.</p>
+                </div>
+                
+                <form id="otpForm">
+                    <div class="form-group">
+                        <label for="otpInput">Enter OTP</label>
+                        <div class="otp-input-group">
+                            <input type="text" class="otp-input" maxlength="1" data-index="0">
+                            <input type="text" class="otp-input" maxlength="1" data-index="1">
+                            <input type="text" class="otp-input" maxlength="1" data-index="2">
+                            <input type="text" class="otp-input" maxlength="1" data-index="3">
+                            <input type="text" class="otp-input" maxlength="1" data-index="4">
+                            <input type="text" class="otp-input" maxlength="1" data-index="5">
+                        </div>
+                        <input type="hidden" id="otpValue">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="newPassword">New Password</label>
+                        <input type="password" id="newPassword" placeholder="Enter new password" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm New Password</label>
+                        <input type="password" id="confirmPassword" placeholder="Confirm new password" required>
+                    </div>
+                    
+                    <div class="resend-otp">
+                        <p>Didn't receive the OTP? <a href="#" id="resendOtp">Resend OTP</a> <span class="otp-timer" id="otpTimer">(02:00)</span></p>
+                    </div>
+                    
+                    <button type="submit" class="btn" style="width: 100%;" id="verifyOtpBtn">Reset Password</button>
+                    
+                    <div style="text-align: center; margin-top: 20px;">
+                        <a class="back-to-login" id="backToLoginFromOtp">Back to Login</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>PRO NOOB</h3>
+                    <div class="footer-address">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Silicon Valley, CA 94000, USA</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@pronoob.com</p>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#popular-courses"><i class="fas fa-chevron-right"></i> Popular Courses</a></li>
+                        <li><a href="#offers"><i class="fas fa-chevron-right"></i> Special Offers</a></li>
+                        <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Testimonials</a></li>
+                        <li><a href="#mentors"><i class="fas fa-chevron-right"></i> Mentors</a></li>
+                        <li><a href="#blogs"><i class="fas fa-chevron-right"></i> Blogs</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Payment Methods</h3>
+                    <p style="color: #cbd5e1; margin-bottom: 15px;">We accept all major payment methods</p>
+                    <div class="payment-methods">
+                        <div class="payment-method">Visa</div>
+                        <div class="payment-method">MasterCard</div>
+                        <div class="payment-method">PayPal</div>
+                        <div class="payment-method">Apple Pay</div>
+                        <div class="payment-method">Google Pay</div>
+                        <div class="payment-method">Bank Transfer</div>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Support Center</h3>
+                    <div class="support-center">
+                        <p><i class="fas fa-life-ring" style="color: var(--secondary); margin-right: 10px;"></i> 24/7 Technical Support</p>
+                        <p><i class="fas fa-headset" style="color: var(--secondary); margin-right: 10px;"></i> Call: +1 (555) 987-6543</p>
+                        <p><i class="fas fa-envelope" style="color: var(--secondary); margin-right: 10px;"></i> support@pronoob.com</p>
+                        <p><i class="fas fa-comments" style="color: var(--secondary); margin-right: 10px;"></i> Live Chat Available</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 PRO NOOB IT Solutions. All Rights Reserved. | <a href="#" style="color: #94a3b8;">Privacy Policy</a> | <a href="#" style="color: #94a3b8;">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
